@@ -1,7 +1,10 @@
 const express = require("express");
 
-const app = express();
+const server = express();
 const port = process.env.PORT || 3007;
+// process.env.PORT || 3007; A OR B
+// 3000 || 3007 -> 3000
+// undefined || 3007 -> 3007
 
 const books = [
   { id: 1, title: "The Wild Robot", available: true },
@@ -9,11 +12,17 @@ const books = [
   { id: 3, title: "The Hobbit", available: true }
 ];
 
-app.get("/books", function (req, res) {
+server.get("/books", function (req, res) {
   res.json(books);
 });
 
-app.get("/books/:id", function (req, res) {
+// setting up the server
+// set up endpoints / routes / handler
+// HTTP VERB -> GET, POST, PUT, DELETE
+// HTTP PATH -> /books, /books/:id, /books/:id/borrow
+// in postmant -> http://localhost:3007/books/:id -> http://localhost:3007/books/25
+
+server.get("/books/:id", function (req, res) {
   const book = books.find((item) => item.id === Number(req.params.id));
 
   if (!book) {
@@ -24,7 +33,7 @@ app.get("/books/:id", function (req, res) {
   res.json(book);
 });
 
-app.post("/books/:id/borrow", function (req, res) {
+server.post("/books/:id/borrow", function (req, res) {
   const book = books.find((item) => item.id === Number(req.params.id));
 
   if (!book) {
@@ -36,6 +45,10 @@ app.post("/books/:id/borrow", function (req, res) {
   res.json(book);
 });
 
-app.listen(port, function () {
+server.put("/books/:id", function (req, res) {
+  // TODO: Implement this code
+});
+
+server.listen(port, function () {
   console.log(`Library API listening at http://localhost:${port}`);
 });

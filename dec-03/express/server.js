@@ -45,8 +45,22 @@ server.post("/books/:id/borrow", function (req, res) {
   res.json(book);
 });
 
-server.put("/books/:id", function (req, res) {
+server.put("/books/:id", function (request, response) {
+  const indexFound = books.findIndex((currentBook) => currentBook.id === Number(request.params.id));
+
+  if(indexFound < 0) {
+    response.status(404).json({ error: "Book not found" });
+    return;
+  }
+  books[indexFound].title = request.body.title;  
+  books[indexFound].available = request.body.available;
+  response.json(books[indexFound]);
+
   // TODO: Implement this code
+  // 1. Find the book by id
+  // books.findIndex
+  // update the book with the new data at the right index
+  // new data in req.body.title req.body.available
 });
 
 server.listen(port, function () {

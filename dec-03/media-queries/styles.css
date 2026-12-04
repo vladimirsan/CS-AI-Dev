@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  padding: 3rem 1.5rem;
+  background-color: #fff0d8;
+  color: #24342f;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+/* Breakpoint 1: screen widths of 400px and wider. */
+@media (min-width: 400px) {
+  body {
+    background-color: #e9ddf5;
+  }
+}
+
+/* Breakpoint 2: screen widths of 600px and wider. */
+@media (min-width: 600px) {
+  body {
+    background-color: #d7edf2;
+  }
+}
+
+/* Breakpoint 3: screen widths of 900px and wider. */
+@media (min-width: 900px) {
+  body {
+    background-color: #e9f5ef;
+  }
+}

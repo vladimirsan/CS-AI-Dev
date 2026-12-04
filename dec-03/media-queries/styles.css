@@ -1,7 +1,7 @@
 body {
   margin: 0;
   padding: 3rem 1.5rem;
-  background-color: #fff0d8;
+  background-color: black; /* This is the default style --> cellphones */
   color: #24342f;
   font-family: Arial, sans-serif;
   line-height: 1.5;
@@ -12,21 +12,21 @@ main {
   margin: 0 auto;
 }
 
-/* Breakpoint 1: screen widths of 400px and wider. */
+/* Breakpoint 1: screen widths of 400px and wider.  -> bigger phone */
 @media (min-width: 400px) {
   body {
     background-color: #e9ddf5;
   }
 }
 
-/* Breakpoint 2: screen widths of 600px and wider. */
+/* Breakpoint 2: screen widths of 600px and wider. -> tablet */
 @media (min-width: 600px) {
   body {
     background-color: #d7edf2;
   }
 }
 
-/* Breakpoint 3: screen widths of 900px and wider. */
+/* Breakpoint 3: screen widths of 900px and wider. -> desktop */
 @media (min-width: 900px) {
   body {
     background-color: #e9f5ef;

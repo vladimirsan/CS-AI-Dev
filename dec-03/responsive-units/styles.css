@@ -1,0 +1,81 @@
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: #f5f8f1;
+  color: #243039;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  width: 92%;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+.eyebrow {
+  margin-bottom: 0;
+  color: #58735d;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  margin-top: 0.25rem;
+}
+
+section {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 2px solid #243039;
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+section h2,
+section p {
+  margin-top: 0;
+}
+
+.track {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0.35rem;
+  background: #e8f0de;
+}
+
+.bar {
+  min-width: 4rem;
+  padding: 0.75rem;
+  background: #58735d;
+  color: #ffffff;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.pixels {
+  width: 300px;
+}
+
+.percent {
+  width: 60%;
+}
+
+.viewport {
+  width: 40vw;
+}
+
+.root-text {
+  width: 16rem;
+}
+
+.hint {
+  margin: 2rem 0 0;
+  color: #4a5963;
+}

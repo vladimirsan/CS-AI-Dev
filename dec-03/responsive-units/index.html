@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS Responsive Units</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">CSS quick demo</p>
+        <h1>Responsive units: relative to what?</h1>
+        <p>Resize the browser and watch which bars change.</p>
+      </header>
+
+      <section aria-labelledby="pixels-heading">
+        <h2 id="pixels-heading"><code>px</code>: a fixed size</h2>
+        <p>This bar asks for the same width at every browser size.</p>
+        <div class="track">
+          <div class="bar pixels">300px</div>
+        </div>
+      </section>
+
+      <section aria-labelledby="percent-heading">
+        <h2 id="percent-heading"><code>%</code>: relative to the parent</h2>
+        <p>This bar uses 60% of the green track.</p>
+        <div class="track">
+          <div class="bar percent">60%</div>
+        </div>
+      </section>
+
+      <section aria-labelledby="viewport-heading">
+        <h2 id="viewport-heading"><code>vw</code>: relative to the viewport</h2>
+        <p>This bar uses 40% of the browser's width.</p>
+        <div class="track">
+          <div class="bar viewport">40vw</div>
+        </div>
+      </section>
+
+      <section aria-labelledby="rem-heading">
+        <h2 id="rem-heading"><code>rem</code>: relative to root text size</h2>
+        <p>This bar is 16 times the page's root font size.</p>
+        <div class="track">
+          <div class="bar root-text">16rem</div>
+        </div>
+      </section>
+
+      <p class="hint">
+        Responsive pages usually combine units: a percentage for flexible width
+        and <code>rem</code> for readable spacing.
+      </p>
+    </main>
+  </body>
+</html>

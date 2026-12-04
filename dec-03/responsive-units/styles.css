@@ -18,6 +18,7 @@ main {
   padding: 3rem 1rem;
 }
 
+
 .eyebrow {
   margin-bottom: 0;
   color: #58735d;
@@ -52,7 +53,8 @@ section p {
 
 .bar {
   min-width: 4rem;
-  padding: 0.75rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
   background: #58735d;
   color: #ffffff;
   font-weight: bold;
@@ -63,8 +65,12 @@ section p {
   width: 300px;
 }
 
+.parent {
+  width: 200px;
+}
+
 .percent {
-  width: 60%;
+  width: 50%;
 }
 
 .viewport {

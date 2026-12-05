@@ -3,20 +3,22 @@ const passport = require("passport");
 const path = require("node:path");
 const TemporaryLearningStrategy = require("./temporary-learning-strategy");
 
-const app = express();
+const server = express();
 const port = process.env.PORT || 3010;
 
-passport.use(TemporaryLearningStrategy);
-app.use(passport.initialize());
+// Midddeware 1 -> strategy
+passport.use(TemporaryLearningStrategy); // this configures passport to login in the way we want login
+server.use(passport.initialize());  // this configures express
+// Sets up the passport middleware to read the Authorization header and set req.user
 
-app.get("/", (req, res) => {
+server.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "login.html"));
 });
 
 // Passport reads the Authorization header on every request to this route.
 // With valid credentials it sets req.user and calls the next handler.
-app.get("/members", passport.authenticate("basic", { session: false }), (req, res) => {
+server.get("/members", passport.authenticate("basic", { session: false }), (req, res) => {
   res.type("text").send(`Welcome, ${req.user.username}!`);
 });
 
-app.listen(port, () => console.log(`Open http://localhost:${port}`));
+server.listen(port, () => console.log(`Open http://localhost:${port}`));
